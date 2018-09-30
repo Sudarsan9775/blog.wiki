@@ -22,3 +22,7 @@ Get a unique [title tag ](https://moz.com/learn/seo/title-tag) of up to 60 chara
 The backbone of digital marketing is [content](http://www.californiaseopros.com/content-marketing/). It is known for generating traffic, leads and in building brand awareness. A standard blog should not be less than 300 words and one should go beyond content to include videos, webinars, info-graphics and such. Consider the pain points and salient features of your customers and create content based on such. When doing content, don’t stick to that hard product pitch but ensure you have blogs that are based on other relevant subjects that will interest your customers and make them come back.
 
 As a startup, your target is to attract as many site visitors as possible and turn them to customers. The above tips will help you achieve your objectives. Consider also less costly marketing strategies like [social media](http://www.californiaseopros.com/blog/creating-a-social-media-campaign-for-small-business/). Pick social platforms and market your site there, you’ll be amazed how things turn up here.
+
+**Author Bio:** 
+
+Sanjit Mandal has an MBA from [Babson College ](http://www.babson.edu/Academics/graduate/mba/Pages/default.aspx) and is the owner of [California SEO Professionals](http://www.californiaseopros.com/), a digital marketing company focusing on profit-driven strategies that help businesses get more traffic and better conversions. Oh, and he has a 4th degree in Goju Ryu Karate with almost 30 years of training, so you know he means business.
