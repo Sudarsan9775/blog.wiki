@@ -21,7 +21,7 @@ A well-crafted [custom graphic design](https://my2centsdesign.com/) from a good 
 
 Being a business owner, you might not have the time to create the designs yourself. They may also not be worth your time since you have other more important activities. Utilizing a professional graphic designer can one of the best advances in saving the time spent and focusing on your core duties. 
 
-**Effective communication**
+**3.Effective communication**
 
 Good designs will reach past the visual depictions you want to create and enable you to impart more on the thoughts of your customers. An enlightened design transmits ideas that might not be well communicated by use of writings only and thus communicating effectively to your clients.
 
