@@ -9,11 +9,11 @@ Here are some of the benefits you will get from choosing a professional graphic 
 
 An experienced designer will create memorable and long lasting impressions making it to be recognized easily by the clients.
 
-**Creating good first impressions **
+Creating good first impressions
 
  Whether it’s a magazine, brochure, website or a business card for your business, clients only require a couple of moments to judge your brand depending on the marketing material you are using. Good quality custom designs will add to your business credibility and creates a good image for the business - which is of incalculable value.
 
-**Long lasting impressions**
+Long lasting impressions
 
 A well-crafted [custom graphic design](https://my2centsdesign.com/) from a good graphic designer will make impressions that last. Clients will recall the primary thing they will see on your business cards, website, magazine or any other marketing material you intend to use. High-quality visuals for your designs are critical to developing these lasting impressions.
 
