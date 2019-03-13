@@ -1,4 +1,3 @@
-![Content Marketing](https://www.pexels.com/photo/person-typing-on-green-typewrite-938971/)
 For small businesses who want to succeed, using some form of digital content marketing is a strategic move. 
 
 If you’re not using content marketing, you can be sure that your competitors are, and they’re likely getting a bigger piece of the pie than you.
