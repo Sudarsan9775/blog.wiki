@@ -43,7 +43,7 @@ Planning is key for delivering consistent, high quality content to your follower
 
 ●	**SEO**
 
-Search engine optimisation (SEO) is important for content and shouldn’t be overlooked. In its most basic form, SEO means your web content and blogs should have specific keywords so Google (and other search engines) can bring up that page when users enter the keywords or related terms. 
+[Search engine optimisation (SEO)](https://www.clickthrough.co.nz/SEO-Wellington/) is important for content and shouldn’t be overlooked. In its most basic form, SEO means your web content and blogs should have specific keywords so Google (and other search engines) can bring up that page when users enter the keywords or related terms. 
 
 Don’t keyword stuff though! Aim for 1-3% keyword density. 
 
@@ -53,15 +53,15 @@ Work on creating a presence on a few different social media platforms to promote
 
 ●	**Marketing Tools**
 
-You may find it easier to streamline your social media content with the help of a marketing tool. For instance, tools likeBuffer and Hootsuite, allow you to schedule Facebook and Twitter posts weeks in advance so you’re free to do other things. 
+You may find it easier to streamline your social media content with the help of a marketing tool. For instance, tools like [Buffer](https://buffer.com/) and [Hootsuite](https://hootsuite.com/), allow you to schedule Facebook and Twitter posts weeks in advance so you’re free to do other things. 
 
 ●	**Measure**
 
 Keeping track of your views, shares, engagements and conversions is important so you can compare your results over time. 
 
-If you want to start with the basics, then Google Analytics is a must-have tool for keeping track of traffic to your website. Facebook business pages also have an insight tab where you see which posts are performing well, who’s viewing them and when. 
+If you want to start with the basics, then [Google Analytics](https://analytics.google.com/analytics/web/provision/?authuser=0#/provision) is a must-have tool for keeping track of traffic to your website. Facebook business pages also have an insight tab where you see which posts are performing well, who’s viewing them and when. 
 
-For something more sophisticated, a tool like Cyfe can pull data from multiple accounts so you can see all your metrics on one dashboard.
+For something more sophisticated, a tool like [Cyfe](https://www.cyfe.com/) can pull data from multiple accounts so you can see all your metrics on one dashboard.
 
 **Summary**
 
