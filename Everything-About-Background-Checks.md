@@ -16,13 +16,13 @@ There is no other way to this. You hire a criminal to run your industry or carry
 
 Exposing your business to a new face is a brave decision to make. You are taking a big risk. However, you can get some peace of mind if you have accurate information on the criminal record from the police regarding your employee. Criminal activities include embezzlement of funds, sex crimes, and felony convictions and so on. If your preferred candidate has committed any of the mentioned criminal activities, you definitely that they are not reliable hence settle for a trustworthy person.
 
-**Educational Background checks **
+### ## **Educational Background checks **
 
 The rise of technology has vices too. For instance, today some employees hold fake education certificates. You can tell if they are authentic or not just by looking at them as they are any different from the originals.  However, Sterling Risq uses the latest technology to verify the documents provided. The skilled team won't stop until they are sure that the individual got the presented academic documents from an accredited educational institution.
 
 When looking for the right candidates, you need specific academic qualifications However, false qualifications prevent you from achieving that. You end up with unqualified people in your business, and that’s an insult to your highly reputable company. This emphasizes the importance of carrying out education background checks. 
 
-**Employment History **
+### ## **Employment History **
 
 No doubt, you are looking for an employee or employees with experience in a specific field. This makes it easier to run the industry since such employees can work with or without being supervised. Unfortunately, the majority of resumes provided are false.  Your preferred candidate may have been fired from a previous job due to misconduct. Sterling Risq will provide you with an accurate record of the employment history of every individual. That way, you will be in a position to tell whether to hire them or not.
 
