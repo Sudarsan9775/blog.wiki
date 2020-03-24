@@ -11,6 +11,7 @@ Experts such as Sterling Risq carry out background checks with professionalism. 
 Let’s look at each category of background checks and what they are all about;
 
 **Criminal background checks;**
+
 There is no other way to this. You hire a criminal to run your industry or carry out any task, and you will start making significant losses. Some criminals are experts who will paralyze your industry in no time. Before you know it, your industry or institution will be on its knees. If you don’t want that, Sterling Risq's criminal background checks are the way to go. 
 
 Exposing your business to a new face is a brave decision to make. You are taking a big risk. However, you can get some peace of mind if you have accurate information on the criminal record from the police regarding your employee. Criminal activities include embezzlement of funds, sex crimes, and felony convictions and so on. If your preferred candidate has committed any of the mentioned criminal activities, you definitely that they are not reliable hence settle for a trustworthy person.
