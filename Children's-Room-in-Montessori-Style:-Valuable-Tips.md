@@ -2,7 +2,7 @@ The Montessori philosophy promotes the creativity and independence of the child 
 
 When furnishing the nursery, we often focus on our perspective. Following the Montessori philosophy, we should look at everything from the child's point of view: from the ground! If we can't see or reach something while sitting on the floor, neither can the child.
 
-Contrary to what it looks like, you don't have to be an expert in the Montessori method or an experienced interior designer to set up the children's room in such a way that creativity, freedom, and independent exploration are encouraged. The keyword in the case of Montessori is simplicity which is possible to achieve with [https://woodandhearts.com/](Wood-and-Hearts) furniture for little ones.
+Contrary to what it looks like, you don't have to be an expert in the Montessori method or an experienced interior designer to set up the children's room in such a way that creativity, freedom, and independent exploration are encouraged. The keyword in the case of Montessori is simplicity which is possible to achieve with [Wood-and-Hearts](https://woodandhearts.com/) furniture for little ones.
 
 ## Space for books and toys
 
@@ -12,8 +12,11 @@ The wooden boxes on wheels are also an excellent way to store books and toys. Th
 ## Tips
 
 Let's look at all of the elements that we should look out for when decorating a children's room:
+
 ● **Colors.** The walls in the room should be light and neutral. It is not recommended to paint the walls in vivid colors and patterns, as the child should feel calm in their room and primarily focus on toys and other items that will stimulate their development.
+
 ● **Lighting.** It is recommended to choose lighting in a warm and soft shade.
+
 ● **Closet.** When the child begins to walk independently and put his preferences into words, giving him access to his clothes makes sense. A variety of low baskets and hangers are great for hanging clothes. A small wardrobe that the child can open independently is also a good solution.
 
 ## Desk for little ones
