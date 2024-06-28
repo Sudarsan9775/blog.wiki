@@ -11,84 +11,111 @@ The [Official London Theatre](https://officiallondontheatre.com/) eagerly awaits
 ## WINNERS FROM THE OLIVIER AWARDS 2024 WITH MASTERCARD
 
 **Best New Musical**
+
 Operation Mincemeat
 
-Best New Entertainment or Comedy Play
+**Best New Entertainment or Comedy Play**
+
 Stranger Things: The First Shadow
 
 **Best New Play**
+
 Dear England
 
-Best Set Design
+**Best Set Design**
+
 Miriam Buether, Stranger Things: The First Shadow
 
 **Best Sound Design**
+
 Alan Williams - Sunset Boulevard
 
 **Best Lighting Design**
+
 Jack Knowles, Sunset Boulevard
 
 **Best New Dance Production**
+
 La Ruta, Gabriela Carrizo
 
 **Outstanding Achievement in Dance**
+
 Isabela Coracy, Nina: By Whatever Means
 
 **Best New Opera Production**
+
 Innocence
 
 **Outstanding Achievement in Opera**
+
 Antonio Pappano, Royal Opera House
 
 **Outstanding Achievement in an Affiliate Theatre**
+
 Sleepova
 
 **Best Musical Contribution **
+
 Alan Williams - Sunset Boulevard
 
 **Best Costume Design**
+
 Marg Horwell, The Picture of Dorian Gray
 
 **Best Actress**
+
 Sarah Snook, The Picture of Dorian Gray
 
 **Best Actor **
+
 Mark Gatliss, The Motive and the Cue
 
 **Best Actress in a Musical**
+
 Nicole Scherzinger, Sunset Boulevard
 
 **Best Actor in a Musical**
+
 Tom Herbert, Sunset Boulevard
 
 **Best Supporting Actress**
+
 Haydn Gwynne, When Winston Went to War with the Wireless
 
 **Best Supporting Actor**
+
 Will Close, Dear England
 
 **Best Supporting Actress in a Musical**
+
 Amy Trigg, The Little Big Things
 
 **Best Supporting Actor in a Musical**
+
 Jak Malone, Operation Mincemeat
 
 **Best Director**
+
 Jamie Lloyd, Sunset Boulevard
 
 **Best Revival**
+
 Vanya
 
 **Best Musical Revival**
+
 Sunset Boulevard
 
 **Best Family Show**
+
 Dinosaur World Live
 
 **Best Theatre Choreographer**
+
 James Cousins and Arlene Phillips, Guys and Dolls
 
 **Industry Recognition Award**
+
 Sylvia Addison, Vereen Irving, Robert Israel, Richard Walton, and Susan Whiddington
 
 
